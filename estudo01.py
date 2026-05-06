@@ -24,3 +24,19 @@ if nome == "Vithoria" or nome == "Alaska":
     print("\nOlá pessoal")
 else:
     print("Erro de Identificação")
+
+
+#-------------------------------
+
+valor_compra = float(input(f'Digite o valor da compra: R$ '))
+print(f'Valor total da compra: R$ {valor_compra}')
+
+if valor_compra > 250:
+    desconto = valor_compra * 0.16
+    valor_final = valor_compra - desconto
+    print(f'Valor com DESCONTO de 16%: R$ {valor_final:.2f}')
+else:
+    print('Valor da compra é igual ou menor que R$250, sem desconto.')
+
+#-------------------------------
+
